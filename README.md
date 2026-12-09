@@ -7,18 +7,20 @@ Pre-requisite knowledge on linear algebra (AI 211), optimization theory, basic s
 
 ## Usage
 The repository is organized into folders based on the weekly topics covered in the class, as follows:
-- Week 1. [Introduction to Machine Learning](/Intro)
-- Week 2. [Exploratory Data Analysis](/Exploratory_Data_Analysis)
-- Week 3. [Linear and Logistic Regression](/Linear_and_Logistic_Regression)
-- Week 4. [Kernel Methods](/Kernel_Methods)
-- Week 5. [Gaussian Processes and Bayesian Optimization](/Gaussian_Process+BayesOpt)
-- Week 6. [Cross-validation and Hyper-parameter Search](/Cross-validation)
-- Week 7. [Neural Networks](/Neural_Networks)
-- Week 8. [Trees, Weak Learners, and Ensemble Learning](/Ensemble_Learning)
-- Week 9. [Linear Dimensionality Reduction and LDA](/Linear_DimReduce+LDA)
-- Week 10. [Nonlinear Dimensionality Reduction](/Nonlinear_DimReduce)
-- Week 11. [Clustering, Density Estimation, Anomaly Detection](/Clustering_Anomaly_Detect)
-- Week 12. [AutoML and Explainable AI (XAI)](/AutoML_and_XAI)
+- Week 01. [Introduction to Machine Learning](/01_Intro)
+- Week 02. [Exploratory Data Analysis](/02_Exploratory_Data_Analysis)
+- Week 03. [Linear Regression](/03_Linear_Regression)
+- Week 04. [Logistic Regression](/04_Logistic_Regression)
+- Week 05. [Kernel Methods](/05_Kernel_Methods)
+- Week 06. [Gaussian Processes and Bayesian Optimization](/06_GP_BayesOpt)
+- Week 07. [Cross-validation and Hyper-parameter Tuning](/07_Cross-validation_Tuning)
+- Week 08. [Neural Networks](/08_Neural_Networks)
+- Week 09. [Trees and Ensemble Learning](/09_Trees_and_Ensemble_Learning)
+- Week 10. [Linear Dimensionality Reduction](/10_Linear_DimReduce)
+- Week 11. [Nonlinear Dimensionality Reduction](/11_Nonlinear_DimReduce)
+- Week 12. [Clustering, Density Estimation, Anomaly Detection](/12_Clustering_KDE_AD)
+- Week 13. [Time Series Analysis](/13_Time_Series)
+- Week 14. [Explainable AI (XAI)](/14_XAI)
 
 ## Contributing
 If you find any issues or have any suggestions for improvement, feel free to contact me via kspilario@up.edu.ph. If any codes are not working on your terminal, let me know. :)
